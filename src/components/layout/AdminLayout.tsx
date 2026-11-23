@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import type { UserRole } from '../../types/database';
+import { BanoQabilLogo } from '../common/BanoQabilLogo';
 
 export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const { user, role, logout, switchDemoRole } = useAuth();
@@ -71,19 +72,10 @@ export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children
       {/* Sidebar for Desktop */}
       <aside className="hidden lg:flex lg:flex-col w-64 bg-slate-900 border-r border-slate-800 text-slate-300">
         {/* Brand header */}
-        <div className="h-20 flex items-center px-6 border-b border-slate-800 gap-3">
-          <div className="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md">
-            <GraduationCap className="w-6 h-6" />
-          </div>
-          <div>
-            <div className="flex items-center gap-1.5">
-              <span className="font-bold text-white tracking-tight">BANO QABIL</span>
-              <span className="text-[10px] bg-emerald-500/20 text-emerald-400 font-bold px-1.5 py-0.5 rounded">
-                RYK
-              </span>
-            </div>
-            <p className="text-[11px] text-slate-400">Admin Management Portal</p>
-          </div>
+        <div className="h-20 flex items-center px-4 border-b border-slate-800">
+          <Link to="/" className="flex items-center">
+            <BanoQabilLogo size="sm" light={true} showSubtitle={true} />
+          </Link>
         </div>
 
         {/* Navigation Items */}

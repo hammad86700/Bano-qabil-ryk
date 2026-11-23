@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  GraduationCap,
   Target,
   Compass,
   CheckCircle,
@@ -12,9 +11,12 @@ import {
   ShieldCheck,
   Users,
   Award,
+  ThumbsUp,
+  ExternalLink,
 } from 'lucide-react';
 import { dbService } from '../../services/dbService';
 import type { Campus, WebsiteContent } from '../../types/database';
+import { BanoQabilLogo } from '../../components/common/BanoQabilLogo';
 
 export const AboutPage: React.FC = () => {
   const [campuses, setCampuses] = useState<Campus[]>([]);
@@ -37,7 +39,10 @@ export const AboutPage: React.FC = () => {
       {/* Header Banner */}
       <section className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white py-16 px-4">
         <div className="max-w-7xl mx-auto text-center space-y-4">
-          <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-950 px-3 py-1 rounded-full border border-emerald-800">
+          <div className="flex justify-center mb-2">
+            <BanoQabilLogo size="lg" light={true} showSubtitle={true} />
+          </div>
+          <span className="inline-block text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-950 px-3 py-1 rounded-full border border-emerald-800">
             About Institute
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
@@ -46,6 +51,18 @@ export const AboutPage: React.FC = () => {
           <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
             A pioneering digital skills and youth empowerment program delivering 100% free IT scholarships to boys and girls across District Rahim Yar Khan.
           </p>
+          <div className="pt-2">
+            <a
+              href="https://www.facebook.com/BanoQabilRYK/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-blue-300 bg-blue-500/20 border border-blue-400/30 px-4 py-1.5 rounded-full hover:bg-blue-500/30 transition-colors"
+            >
+              <ThumbsUp className="w-3.5 h-3.5" />
+              Follow official announcements on Facebook (@BanoQabilRYK)
+              <ExternalLink className="w-3 h-3 ml-0.5" />
+            </a>
+          </div>
         </div>
       </section>
 

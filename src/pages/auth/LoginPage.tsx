@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
-  GraduationCap,
   LogIn,
   Lock,
   Mail,
@@ -13,6 +12,7 @@ import {
   Eye,
   EyeOff,
 } from 'lucide-react';
+import { BanoQabilLogo } from '../../components/common/BanoQabilLogo';
 import { useAuth, DEMO_USERS } from '../../context/AuthContext';
 import type { UserRole } from '../../types/database';
 
@@ -69,11 +69,9 @@ export const LoginPage: React.FC = () => {
     <div className="min-h-[80vh] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-md w-full space-y-6">
         {/* Brand Header */}
-        <div className="text-center space-y-2">
-          <Link to="/" className="inline-flex items-center gap-2.5">
-            <div className="w-12 h-12 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md">
-              <GraduationCap className="w-7 h-7" />
-            </div>
+        <div className="text-center space-y-3">
+          <Link to="/" className="inline-flex justify-center">
+            <BanoQabilLogo size="md" showSubtitle={true} />
           </Link>
           <h1 className="text-2xl font-bold text-slate-900 tracking-tight">
             Sign In to Bano Qabil Portal

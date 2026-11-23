@@ -17,9 +17,14 @@ import {
   Laptop,
   HeartHandshake,
   TrendingUp,
+  ThumbsUp,
+  ExternalLink,
 } from 'lucide-react';
 import { dbService } from '../../services/dbService';
 import type { Course, CourseCategory, Announcement, FAQ, Campus } from '../../types/database';
+import { BanoQabilLogo } from '../../components/common/BanoQabilLogo';
+import { CampusActivitiesSlider } from '../../components/home/CampusActivitiesSlider';
+import { CampusGallery } from '../../components/home/CampusGallery';
 
 export const HomePage: React.FC = () => {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -71,6 +76,21 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Hero Left Content */}
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                <BanoQabilLogo size="sm" light={true} showSubtitle={false} />
+                <span className="hidden sm:inline-block text-slate-600">|</span>
+                <a
+                  href="https://www.facebook.com/BanoQabilRYK/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-300 text-xs font-semibold hover:bg-blue-500/25 transition-colors"
+                >
+                  <ThumbsUp className="w-3.5 h-3.5 text-blue-400" />
+                  Official Page: @BanoQabilRYK
+                  <ExternalLink className="w-3 h-3 ml-0.5" />
+                </a>
+              </div>
+
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium">
                 <Sparkles className="w-4 h-4 text-emerald-400 animate-spin" />
                 <span>Bano Qabil Rahim Yar Khan • Batch 1 Admissions Open</span>
@@ -222,6 +242,11 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* 2.5 CAMPUS ACTIVITIES SLIDER */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <CampusActivitiesSlider />
       </section>
 
       {/* 3. WHY CHOOSE BANO QABIL RAHIM YAR KHAN */}
@@ -421,6 +446,9 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* 4.5 CAMPUS LIFE & ACTIVITIES GALLERY */}
+      <CampusGallery />
+
       {/* 5. VISUAL ADMISSION PROCESS PREVIEW */}
       <section className="bg-slate-900 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -582,6 +610,65 @@ export const HomePage: React.FC = () => {
           >
             Explore All Categorized FAQs →
           </Link>
+        </div>
+      </section>
+
+      {/* 7.5 OFFICIAL FACEBOOK COMMUNITY HIGHLIGHT */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative overflow-hidden rounded-3xl bg-linear-to-r from-blue-900 via-indigo-950 to-slate-900 border border-blue-500/30 p-8 sm:p-12 text-white shadow-2xl">
+          {/* Subtle decorative circles */}
+          <div className="absolute -top-12 -right-12 w-64 h-64 bg-blue-500/10 rounded-full blur-2xl pointer-events-none" />
+          <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-indigo-500/10 rounded-full blur-2xl pointer-events-none" />
+
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-8 space-y-4 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/40 text-blue-300 text-xs font-semibold">
+                <ThumbsUp className="w-3.5 h-3.5" />
+                <span>Official Social Media Channel • @BanoQabilRYK</span>
+              </div>
+
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight">
+                Join 25,000+ Students & Parents on Our Official Facebook Page
+              </h2>
+
+              <p className="text-blue-100 text-sm sm:text-base max-w-2xl leading-relaxed">
+                Stay updated daily with real entry test photos, classroom highlights, instructor announcements, merit list releases, and student success stories across District Rahim Yar Khan.
+              </p>
+
+              {/* Quick stats pills */}
+              <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs text-blue-200">
+                <span className="bg-white/10 px-3 py-1.5 rounded-lg backdrop-blur-xs flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+                  Live Event Coverage
+                </span>
+                <span className="bg-white/10 px-3 py-1.5 rounded-lg backdrop-blur-xs">
+                  📸 Daily Activity Albums
+                </span>
+                <span className="bg-white/10 px-3 py-1.5 rounded-lg backdrop-blur-xs">
+                  📢 Official Circulars
+                </span>
+              </div>
+            </div>
+
+            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col items-center justify-center gap-4">
+              <a
+                href="https://www.facebook.com/BanoQabilRYK/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm rounded-2xl shadow-xl shadow-blue-600/30 transition-all transform hover:-translate-y-0.5"
+              >
+                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+                Visit Facebook Page
+                <ExternalLink className="w-4 h-4 ml-1" />
+              </a>
+
+              <p className="text-xs text-blue-300 text-center">
+                facebook.com/BanoQabilRYK
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
