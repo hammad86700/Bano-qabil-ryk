@@ -14,30 +14,134 @@ interface GalleryItem {
 }
 
 const GALLERY_ITEMS: GalleryItem[] = [
+  // Authentic Graduation Ceremony Photos
   {
-    id: '1',
+    id: 'grad-1',
+    title: 'Grand Convocation Ceremony 2026',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-1.jpg',
+    campus: 'Main Auditorium, Rahim Yar Khan',
+    date: 'Recent Academic Convocation',
+    description: 'Hundreds of proud graduates in their official graduation gowns receiving accredited IT diplomas in a prestigious ceremony.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-2',
+    title: 'Leadership & Keynote Dignitaries on Stage',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-2.jpg',
+    campus: 'Alkhidmat Convocation Arena, RYK',
+    date: 'Recent Academic Convocation',
+    description: 'Eminent scholars, tech industry patrons, and Alkhidmat leadership addressing the graduating youth of Southern Punjab.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-3',
+    title: 'Merit Honors & Distinction Awards',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-3.jpg',
+    campus: 'Main Auditorium, Rahim Yar Khan',
+    date: 'Recent Academic Convocation',
+    description: 'Distinction shields and certificates of merit awarded to top performers across Web Development, Python AI, and UI/UX Design.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-4',
+    title: 'Official IT Diploma & Certificate Conferment',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-4.jpg',
+    campus: 'Alkhidmat Convocation Arena, RYK',
+    date: 'Recent Academic Convocation',
+    description: 'Successful candidates receiving verified digital credentials backed by QR code verification for international employers.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-5',
+    title: 'Parents & Community Pride Celebration',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-5.jpg',
+    campus: 'Main Auditorium, Rahim Yar Khan',
+    date: 'Recent Academic Convocation',
+    description: 'Parents and family elders witnessing their children step into thriving tech careers with 100% free institutional education.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-6',
+    title: 'Next-Gen IT Professionals & Freelancers Class',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-6.jpg',
+    campus: 'Convention Grounds, Rahim Yar Khan',
+    date: 'Recent Academic Convocation',
+    description: 'Graduates standing united with their diplomas, ready to capture remote global opportunities and drive digital exports.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'grad-7',
+    title: 'Alkhidmat Foundation Youth Empowerment Vision',
+    category: 'convocation',
+    categoryLabel: 'Graduation Ceremony',
+    image: '/images/graduation-ceremony/grad-7.jpg',
+    campus: 'Main Auditorium, Rahim Yar Khan',
+    date: 'Recent Academic Convocation',
+    description: 'Commitment to scaling 100% free IT scholarships to over 15,000 students across District Rahim Yar Khan.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+
+  // Authentic IT Lab Photos
+  {
+    id: 'lab-1',
+    title: 'Advanced Computer Lab — Web & AI Session',
+    category: 'labs',
+    categoryLabel: 'IT Computer Labs',
+    image: '/images/it-lab/lab-1.jpg',
+    campus: 'Railway Road Main Campus, RYK',
+    date: 'Daily Physical Classes',
+    description: 'Students actively coding full stack web applications and Python scripts at dedicated individual terminals with high-speed internet.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'lab-2',
+    title: 'Modern Coding Workstations & Optical Fiber Network',
+    category: 'labs',
+    categoryLabel: 'IT Computer Labs',
+    image: '/images/it-lab/lab-2.jpg',
+    campus: 'City Tech Center, Khanpur Road, RYK',
+    date: 'Daily Physical Classes',
+    description: 'State-of-the-art computer lab infrastructure designed to simulate real software house environments for students.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+  {
+    id: 'lab-3',
+    title: 'Hands-on Instructor Guidance & Code Reviews',
+    category: 'labs',
+    categoryLabel: 'IT Computer Labs',
+    image: '/images/it-lab/lab-3.jpg',
+    campus: 'Trust Colony Campus, Rahim Yar Khan',
+    date: 'Daily Physical Classes',
+    description: 'Mentors working directly alongside students, resolving programming bugs and coaching on GitHub and cloud deployment.',
+    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
+  },
+
+  // Other Campus Activities
+  {
+    id: 'test-1',
     title: 'Aptitude Test Mega Drive 2026',
     category: 'tests',
     categoryLabel: 'Entry Test',
     image: 'https://images.unsplash.com/photo-1544531585-9847b68c8c86?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Khawaja Fareed Auditorium / Railway Road Campus, RYK',
+    campus: 'Khawaja Fareed Auditorium, RYK',
     date: 'February 2026',
     description: 'Over 8,500 youth from Rahim Yar Khan, Khanpur, and Sadiqabad gathered for the 100% scholarship entry test for IT courses.',
     facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
   },
   {
-    id: '2',
-    title: 'High-Tech Computer Lab - Batch 03 Python Session',
-    category: 'labs',
-    categoryLabel: 'Tech Labs',
-    image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Main Campus, Railway Road, Rahim Yar Khan',
-    date: 'March 2026',
-    description: 'Students building automated machine learning models and web backends under industry mentors.',
-    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
-  },
-  {
-    id: '3',
+    id: 'female-1',
     title: 'Dedicated Female Cohort - Web & Graphic Design',
     category: 'female',
     categoryLabel: 'Female Batches',
@@ -48,7 +152,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
   },
   {
-    id: '4',
+    id: 'seminar-1',
     title: 'Freelancing & Upwork Success Summit',
     category: 'seminars',
     categoryLabel: 'Seminars & Workshops',
@@ -56,50 +160,6 @@ const GALLERY_ITEMS: GalleryItem[] = [
     campus: 'City Tech Center, Khanpur Road, RYK',
     date: 'April 2026',
     description: 'Top rated Fiverr and Upwork freelancers guiding students on foreign remittance, client pitching, and portfolio creation.',
-    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
-  },
-  {
-    id: '5',
-    title: 'Annual Certificate Award Convocation',
-    category: 'convocation',
-    categoryLabel: 'Convocation',
-    image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Alkhidmat Community Hall, Rahim Yar Khan',
-    date: 'May 2026',
-    description: 'Graduates receiving Government-endorsed certificates with distinguished guests, scholars, and community patrons.',
-    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
-  },
-  {
-    id: '6',
-    title: 'Cyber Security & Network Defense Workshop',
-    category: 'labs',
-    categoryLabel: 'Tech Labs',
-    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Railway Road Main Campus, RYK',
-    date: 'February 2026',
-    description: 'Hands-on ethical hacking simulations and perimeter defense training for aspiring security analysts.',
-    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
-  },
-  {
-    id: '7',
-    title: 'Orientation Day for New Admissions',
-    category: 'seminars',
-    categoryLabel: 'Seminars & Workshops',
-    image: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Trust Colony Campus, RYK',
-    date: 'January 2026',
-    description: 'Welcoming enrolled scholars to the Bano Qabil family and outlining the 4-month skills-to-employment roadmap.',
-    facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
-  },
-  {
-    id: '8',
-    title: 'Women in AI & Digital Marketing Bootcamp',
-    category: 'female',
-    categoryLabel: 'Female Batches',
-    image: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=1200&auto=format&fit=crop',
-    campus: 'Sadiqabad Sub-Campus (Model Town), Dist. RYK',
-    date: 'March 2026',
-    description: 'Special weekend bootcamp covering prompt engineering, Meta Ads manager, and international brand marketing.',
     facebookUrl: 'https://www.facebook.com/BanoQabilRYK/'
   }
 ];
@@ -109,12 +169,12 @@ export const CampusGallery: React.FC = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<GalleryItem | null>(null);
 
   const categories = [
-    { id: 'all', label: 'All Activities' },
-    { id: 'tests', label: 'Entry Test Drives' },
-    { id: 'labs', label: 'Computer Labs' },
-    { id: 'female', label: 'Female Cohorts' },
-    { id: 'seminars', label: 'Workshops & Seminars' },
-    { id: 'convocation', label: 'Convocations' },
+    { id: 'all', label: 'All Moments' },
+    { id: 'convocation', label: '🎓 Graduation Ceremony' },
+    { id: 'labs', label: '💻 IT Computer Labs' },
+    { id: 'female', label: '👩‍💻 Female Cohorts' },
+    { id: 'tests', label: '📝 Entry Test Drives' },
+    { id: 'seminars', label: '🚀 Freelancing Seminars' },
   ];
 
   const filteredItems = activeCategory === 'all'

@@ -25,6 +25,7 @@ import type { Course, CourseCategory, Announcement, FAQ, Campus } from '../../ty
 import { BanoQabilLogo } from '../../components/common/BanoQabilLogo';
 import { CampusActivitiesSlider } from '../../components/home/CampusActivitiesSlider';
 import { CampusGallery } from '../../components/home/CampusGallery';
+import { HeroBackgroundSlider } from '../../components/home/HeroBackgroundSlider';
 
 export const HomePage: React.FC = () => {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -66,13 +67,12 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-20 pb-16">
-      {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white pt-16 pb-24 md:pt-24 md:pb-32">
-        {/* Background ambient lighting */}
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
+      {/* 1. HERO SECTION WITH GRADUATION CEREMONY BACKGROUND SLIDESHOW */}
+      <section className="relative overflow-hidden bg-slate-950 text-white pt-16 pb-28 md:pt-24 md:pb-36 min-h-[90vh] flex flex-col justify-center">
+        {/* Animated Graduation Ceremony Background Slideshow */}
+        <HeroBackgroundSlider />
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 my-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Hero Left Content */}
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">

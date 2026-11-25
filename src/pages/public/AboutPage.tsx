@@ -187,6 +187,81 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
+      {/* Visual Showcase: Graduation & Lab Environment */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 border border-slate-800 shadow-xl space-y-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <span className="text-xs uppercase font-bold text-emerald-400 bg-emerald-950 px-3 py-1 rounded-full border border-emerald-800">
+                Ground Reality & Facilities
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight mt-2">
+                Graduation Ceremonies & Modern IT Labs
+              </h2>
+              <p className="text-slate-300 text-sm mt-1 max-w-xl">
+                Experience real moments from our physical coding laboratories and our celebratory graduation convocations in District Rahim Yar Khan.
+              </p>
+            </div>
+            <Link
+              to="/"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300"
+            >
+              Explore Full Campus Gallery →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="group relative rounded-2xl overflow-hidden aspect-4/3 bg-slate-800 border border-slate-700">
+              <img
+                src="/images/graduation-ceremony/grad-1.jpg"
+                alt="Grand Convocation Ceremony"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-4">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Convocation</span>
+                <p className="text-xs font-bold text-white leading-snug">Grand Certificate Ceremony</p>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden aspect-4/3 bg-slate-800 border border-slate-700">
+              <img
+                src="/images/it-lab/lab-1.jpg"
+                alt="High-Tech Coding Lab"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-4">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">IT Coding Labs</span>
+                <p className="text-xs font-bold text-white leading-snug">Dedicated Student Workstations</p>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden aspect-4/3 bg-slate-800 border border-slate-700">
+              <img
+                src="/images/graduation-ceremony/grad-3.jpg"
+                alt="Convocation Top Achievers"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-4">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Distinction</span>
+                <p className="text-xs font-bold text-white leading-snug">Top Cohort Achiever Awards</p>
+              </div>
+            </div>
+
+            <div className="group relative rounded-2xl overflow-hidden aspect-4/3 bg-slate-800 border border-slate-700">
+              <img
+                src="/images/it-lab/lab-2.jpg"
+                alt="Modern IT Infrastructure"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-4">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Infrastructure</span>
+                <p className="text-xs font-bold text-white leading-snug">Fiber Network & Dual Displays</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Call to action */}
       <section className="max-w-4xl mx-auto px-4 text-center">
         <div className="bg-slate-900 text-white rounded-2xl p-8 sm:p-10 space-y-4 shadow-xl">
