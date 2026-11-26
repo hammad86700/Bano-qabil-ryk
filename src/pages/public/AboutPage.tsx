@@ -69,22 +69,22 @@ export const AboutPage: React.FC = () => {
       {/* Mission & Vision */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs space-y-4">
-            <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+          <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 shadow-xs space-y-4 transition-colors">
+            <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-400 flex items-center justify-center font-bold">
               <Target className="w-6 h-6" />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900">Our Mission</h2>
-            <p className="text-sm text-slate-600 leading-relaxed">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Our Mission</h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               To provide world-class, practical, and completely accessible IT education to every motivated young mind in Rahim Yar Khan. By removing financial obstacles and introducing cutting-edge software engineering, artificial intelligence, and design curricula, we enable youth to earn dignified remote livelihoods and fuel the national economy.
             </p>
           </div>
 
-          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs space-y-4">
-            <div className="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center font-bold">
+          <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 shadow-xs space-y-4 transition-colors">
+            <div className="w-12 h-12 rounded-xl bg-teal-100 dark:bg-teal-950/80 text-teal-700 dark:text-teal-400 flex items-center justify-center font-bold">
               <Compass className="w-6 h-6" />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900">Our Vision</h2>
-            <p className="text-sm text-slate-600 leading-relaxed">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Our Vision</h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               To establish District Rahim Yar Khan as an internationally recognized technology and freelancing powerhouse in Southern Punjab, producing thousands of certified programmers, remote digital specialists, and tech entrepreneurs who drive community prosperity.
             </p>
           </div>
@@ -94,35 +94,35 @@ export const AboutPage: React.FC = () => {
       {/* Core Educational Objectives */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
-          <span className="text-xs uppercase font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+          <span className="text-xs uppercase font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 px-3 py-1 rounded-full">
             Key Objectives
           </span>
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
             Educational Objectives & Values
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="bg-slate-50 border border-slate-200 rounded-xl p-6 space-y-3">
-            <CheckCircle className="w-6 h-6 text-emerald-600" />
-            <h3 className="text-base font-bold text-slate-900">Hands-on Practical Mastery</h3>
-            <p className="text-xs text-slate-600 leading-relaxed">
+          <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-3 transition-colors">
+            <CheckCircle className="w-6 h-6 text-emerald-600 dark:text-emerald-400" />
+            <h3 className="text-base font-bold text-slate-900 dark:text-white">Hands-on Practical Mastery</h3>
+            <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
               Every course emphasizes lab assignments, real client simulators, and production capstone projects rather than dry theoretical exams.
             </p>
           </div>
 
-          <div className="bg-slate-50 border border-slate-200 rounded-xl p-6 space-y-3">
-            <CheckCircle className="w-6 h-6 text-emerald-600" />
-            <h3 className="text-base font-bold text-slate-900">Uncompromised Meritocracy</h3>
-            <p className="text-xs text-slate-600 leading-relaxed">
+          <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-3 transition-colors">
+            <CheckCircle className="w-6 h-6 text-emerald-600 dark:text-emerald-400" />
+            <h3 className="text-base font-bold text-slate-900 dark:text-white">Uncompromised Meritocracy</h3>
+            <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
               Admissions and seat allocations are determined 100% by competitive aptitude assessment and verification, ensuring equal access for all tehsils.
             </p>
           </div>
 
-          <div className="bg-slate-50 border border-slate-200 rounded-xl p-6 space-y-3">
-            <CheckCircle className="w-6 h-6 text-emerald-600" />
-            <h3 className="text-base font-bold text-slate-900">Youth Financial Independence</h3>
-            <p className="text-xs text-slate-600 leading-relaxed">
+          <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-3 transition-colors">
+            <CheckCircle className="w-6 h-6 text-emerald-600 dark:text-emerald-400" />
+            <h3 className="text-base font-bold text-slate-900 dark:text-white">Youth Financial Independence</h3>
+            <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
               Equipping students with verified digital skills to earn through Upwork, Fiverr, international software houses, or local tech startups.
             </p>
           </div>
@@ -132,13 +132,13 @@ export const AboutPage: React.FC = () => {
       {/* Rahim Yar Khan Campus Information */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
-          <span className="text-xs uppercase font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+          <span className="text-xs uppercase font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 px-3 py-1 rounded-full">
             Our Presence
           </span>
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
             Rahim Yar Khan Campuses
           </h2>
-          <p className="text-slate-600 text-sm">
+          <p className="text-slate-600 dark:text-slate-400 text-sm">
             Visit our fully equipped physical campuses across District Rahim Yar Khan.
           </p>
         </div>
@@ -147,37 +147,37 @@ export const AboutPage: React.FC = () => {
           {campuses.map((camp) => (
             <div
               key={camp.id}
-              className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-4 hover:border-emerald-400 transition-colors"
+              className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-xs space-y-4 hover:border-emerald-500/50 transition-all"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md">
+                <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/80 px-2.5 py-1 rounded-md">
                   {camp.code}
                 </span>
                 <span className="w-2 h-2 rounded-full bg-emerald-500" />
               </div>
 
-              <h3 className="text-lg font-bold text-slate-900">{camp.name}</h3>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">{camp.name}</h3>
 
-              <div className="space-y-2 text-xs text-slate-600">
+              <div className="space-y-2 text-xs text-slate-600 dark:text-slate-300">
                 <div className="flex items-start gap-2">
-                  <MapPin className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
+                  <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
                   <span>{camp.address}</span>
                 </div>
                 {camp.phone && (
                   <div className="flex items-center gap-2">
-                    <Phone className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>{camp.phone}</span>
                   </div>
                 )}
                 {camp.email && (
                   <div className="flex items-center gap-2">
-                    <Mail className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <Mail className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>{camp.email}</span>
                   </div>
                 )}
                 {camp.in_charge_name && (
-                  <div className="flex items-center gap-2 pt-2 border-t border-slate-100 font-medium text-slate-700">
-                    <Users className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <div className="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800 font-medium text-slate-700 dark:text-slate-300">
+                    <Users className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>Campus In-charge: {camp.in_charge_name}</span>
                   </div>
                 )}

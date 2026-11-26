@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
+import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { ChatbotWidget } from './components/chatbot/ChatbotWidget';
@@ -43,16 +44,17 @@ import { StudentDashboardPage } from './pages/student/StudentDashboardPage';
 
 export function App() {
   return (
-    <AuthProvider>
-      <BrowserRouter>
-        <Routes>
-          {/* 1. PUBLIC WEBSITE ENVIRONMENT */}
-          <Route
-            path="/*"
-            element={
-              <div className="min-h-screen flex flex-col bg-slate-50 text-slate-800">
-                <Navbar />
-                <main className="flex-1">
+    <ThemeProvider>
+      <AuthProvider>
+        <BrowserRouter>
+          <Routes>
+            {/* 1. PUBLIC WEBSITE ENVIRONMENT */}
+            <Route
+              path="/*"
+              element={
+                <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors">
+                  <Navbar />
+                  <main className="flex-1">
                   <Routes>
                     <Route path="/" element={<HomePage />} />
                     <Route path="/about" element={<AboutPage />} />
@@ -109,7 +111,7 @@ export function App() {
             path="/teacher/*"
             element={
               <ProtectedRoute allowedRoles={['teacher', 'super_admin', 'institute_admin']}>
-                <div className="min-h-screen bg-slate-100 flex flex-col">
+                <div className="min-h-screen bg-slate-100 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col transition-colors">
                   <Navbar />
                   <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
                     <Routes>
@@ -128,7 +130,7 @@ export function App() {
             path="/student/*"
             element={
               <ProtectedRoute allowedRoles={['student', 'super_admin']}>
-                <div className="min-h-screen bg-slate-100 flex flex-col">
+                <div className="min-h-screen bg-slate-100 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col transition-colors">
                   <Navbar />
                   <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
                     <Routes>
@@ -145,6 +147,7 @@ export function App() {
         </Routes>
       </BrowserRouter>
     </AuthProvider>
+  </ThemeProvider>
   );
 }
 

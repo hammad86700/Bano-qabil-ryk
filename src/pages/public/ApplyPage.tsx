@@ -362,19 +362,19 @@ export const ApplyPage: React.FC = () => {
     <div className="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8">
       {/* Page Header */}
       <div className="text-center space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+        <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/70 px-3 py-1 rounded-full border border-emerald-200 dark:border-emerald-800/60">
           Admission Session 2026
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
           Online Student Admission Form
         </h1>
-        <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto">
+        <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-xl mx-auto">
           Apply for 100% Free IT Scholarships in Rahim Yar Khan. Complete all 7 steps below carefully.
         </p>
       </div>
 
       {/* 7-Step Progress Stepper */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-xs transition-colors">
         <div className="flex items-center justify-between overflow-x-auto pb-2 scrollbar-none gap-2">
           {stepsList.map((s) => (
             <div
@@ -384,10 +384,10 @@ export const ApplyPage: React.FC = () => {
               }}
               className={`flex items-center gap-2 cursor-pointer transition-colors shrink-0 ${
                 s.num === step
-                  ? 'text-emerald-700 font-bold'
+                  ? 'text-emerald-700 dark:text-emerald-400 font-bold'
                   : s.num < step
-                  ? 'text-emerald-800 font-medium'
-                  : 'text-slate-400 font-normal'
+                  ? 'text-emerald-800 dark:text-emerald-300 font-medium'
+                  : 'text-slate-400 dark:text-slate-500 font-normal'
               }`}
             >
               <div
@@ -395,8 +395,8 @@ export const ApplyPage: React.FC = () => {
                   s.num === step
                     ? 'bg-emerald-600 text-white shadow-xs'
                     : s.num < step
-                    ? 'bg-emerald-100 text-emerald-800'
-                    : 'bg-slate-100 text-slate-400'
+                    ? 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500'
                 }`}
               >
                 {s.num < step ? '✓' : s.num}
@@ -409,14 +409,14 @@ export const ApplyPage: React.FC = () => {
 
       {/* Error alert */}
       {error && (
-        <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 flex items-start gap-3 text-xs text-rose-800">
-          <AlertCircle className="w-4 h-4 text-rose-600 mt-0.5 shrink-0" />
+        <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 flex items-start gap-3 text-xs text-rose-800 dark:text-rose-300">
+          <AlertCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 mt-0.5 shrink-0" />
           <div>{error}</div>
         </div>
       )}
 
       {/* Main Step Form Container */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs transition-colors">
         {/* STEP 1: PERSONAL INFORMATION */}
         {step === 1 && (
           <div className="space-y-6">

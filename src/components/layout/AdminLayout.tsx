@@ -24,6 +24,7 @@ import {
 import { useAuth } from '../../context/AuthContext';
 import type { UserRole } from '../../types/database';
 import { BanoQabilLogo } from '../common/BanoQabilLogo';
+import { ThemeToggle } from '../common/ThemeToggle';
 
 export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const { user, role, logout, switchDemoRole } = useAuth();
@@ -68,7 +69,7 @@ export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children
   };
 
   return (
-    <div className="min-h-screen flex bg-slate-100 text-slate-800">
+    <div className="min-h-screen flex bg-slate-100 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors">
       {/* Sidebar for Desktop */}
       <aside className="hidden lg:flex lg:flex-col w-64 bg-slate-900 border-r border-slate-800 text-slate-300">
         {/* Brand header */}
@@ -116,29 +117,31 @@ export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children
       {/* Main Content Container */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Top Navbar */}
-        <header className="h-20 bg-white border-b border-slate-200 px-4 sm:px-8 flex items-center justify-between gap-4 sticky top-0 z-30">
+        <header className="h-20 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-8 flex items-center justify-between gap-4 sticky top-0 z-30 transition-colors">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setSidebarOpen(!sidebarOpen)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
+              className="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
             >
               {sidebarOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
-            <div className="hidden sm:block text-xs text-slate-500">
-              Campus: <strong className="text-slate-800">Rahim Yar Khan Main Campus</strong>
+            <div className="hidden sm:block text-xs text-slate-500 dark:text-slate-400">
+              Campus: <strong className="text-slate-800 dark:text-slate-200">Rahim Yar Khan Main Campus</strong>
             </div>
           </div>
 
           {/* Quick Evaluator Role Switcher & User Profile */}
           <div className="flex items-center gap-3">
-            <div className="hidden sm:flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl text-xs">
-              <span className="text-[11px] font-bold text-slate-500 px-2 flex items-center gap-1">
-                <Sparkles className="w-3 h-3 text-amber-500" /> Switch Role:
+            <ThemeToggle />
+
+            <div className="hidden sm:flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl text-xs border border-slate-200 dark:border-slate-700">
+              <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 px-2 flex items-center gap-1">
+                <Sparkles className="w-3 h-3 text-amber-500" /> Switch:
               </span>
               <select
                 value={role}
                 onChange={(e) => handleRoleSwitch(e.target.value as UserRole)}
-                className="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-semibold text-slate-800 focus:outline-none"
+                className="bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-lg px-2 py-1 text-xs font-semibold text-slate-800 dark:text-slate-200 focus:outline-hidden"
               >
                 <option value="super_admin">Super Admin</option>
                 <option value="institute_admin">Institute Admin</option>
@@ -149,12 +152,12 @@ export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children
               </select>
             </div>
 
-            <div className="flex items-center gap-2 pl-2 border-l border-slate-200">
+            <div className="flex items-center gap-2 pl-2 border-l border-slate-200 dark:border-slate-700">
               <div className="text-right hidden md:block">
-                <span className="text-xs font-bold text-slate-800 block leading-tight">
+                <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block leading-tight">
                   {user?.fullName || 'Administrator'}
                 </span>
-                <span className="text-[10px] text-emerald-700 font-semibold uppercase tracking-wider block">
+                <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold uppercase tracking-wider block">
                   {role.replace('_', ' ')}
                 </span>
               </div>
@@ -162,7 +165,7 @@ export const AdminLayout: React.FC<{ children?: React.ReactNode }> = ({ children
               <button
                 onClick={handleLogout}
                 title="Log Out"
-                className="p-2 text-slate-400 hover:text-rose-600 rounded-xl hover:bg-slate-100 transition-colors"
+                className="p-2 text-slate-400 hover:text-rose-600 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
               >
                 <LogOut className="w-4 h-4" />
               </button>

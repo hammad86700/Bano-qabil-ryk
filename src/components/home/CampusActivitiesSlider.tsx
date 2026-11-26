@@ -130,7 +130,7 @@ export const CampusActivitiesSlider: React.FC = () => {
   const currentSlide = slides[currentIndex];
 
   return (
-    <section className="relative overflow-hidden rounded-3xl border border-slate-200/80 shadow-2xl bg-slate-950 text-white group">
+    <section className="relative overflow-hidden rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-2xl bg-slate-950 text-white group transition-colors">
       {/* Slide Image Background with Smooth Crossfade */}
       <div className="relative h-[480px] sm:h-[540px] lg:h-[580px] w-full overflow-hidden">
         {slides.map((s, idx) => (

@@ -89,10 +89,10 @@ export const TrackApplicationPage: React.FC = () => {
 
       {/* Verification Query Form */}
       <section className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 no-print">
-        <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-5">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-5">
           <form onSubmit={handleTrack} className="space-y-4">
             <div className="space-y-1">
-              <label className="text-xs font-semibold text-slate-700">
+              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                 Application Reference Number *
               </label>
               <input
@@ -101,15 +101,15 @@ export const TrackApplicationPage: React.FC = () => {
                 value={referenceNumber}
                 onChange={(e) => setReferenceNumber(e.target.value)}
                 placeholder="e.g. BQ-RYK-2026-00001"
-                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 text-slate-800 uppercase"
+                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 text-slate-800 dark:text-slate-100 uppercase placeholder-slate-400 dark:placeholder-slate-500"
               />
-              <p className="text-[11px] text-slate-400">
+              <p className="text-[11px] text-slate-400 dark:text-slate-500">
                 You received this reference code upon submitting your application form.
               </p>
             </div>
 
             <div className="space-y-1">
-              <label className="text-xs font-semibold text-slate-700">
+              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                 CNIC or Mobile Number Verification *
               </label>
               <input
@@ -118,9 +118,9 @@ export const TrackApplicationPage: React.FC = () => {
                 value={authKey}
                 onChange={(e) => setAuthKey(e.target.value)}
                 placeholder="Enter CNIC (e.g. 31303-1234567-1) or Mobile digits"
-                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 text-slate-800"
+                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500"
               />
-              <p className="text-[11px] text-slate-400">
+              <p className="text-[11px] text-slate-400 dark:text-slate-500">
                 Required to protect student privacy and prevent unauthorized profile disclosure.
               </p>
             </div>
@@ -136,8 +136,8 @@ export const TrackApplicationPage: React.FC = () => {
           </form>
 
           {error && (
-            <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 flex items-start gap-3 text-xs text-rose-800">
-              <AlertCircle className="w-4 h-4 text-rose-600 mt-0.5 shrink-0" />
+            <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 flex items-start gap-3 text-xs text-rose-800 dark:text-rose-300">
+              <AlertCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 mt-0.5 shrink-0" />
               <div>{error}</div>
             </div>
           )}
@@ -147,7 +147,7 @@ export const TrackApplicationPage: React.FC = () => {
       {/* Results Display Area */}
       {application && (
         <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
+          <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
             {/* Header with Print Receipt Option */}
             <div className="bg-slate-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1">
@@ -172,9 +172,9 @@ export const TrackApplicationPage: React.FC = () => {
             </div>
 
             {/* Current Status Highlight */}
-            <div className="p-6 sm:p-8 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-50/60">
+            <div className="p-6 sm:p-8 border-b border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-50/60 dark:bg-slate-800/40">
               <div>
-                <span className="text-xs text-slate-500 font-medium block">Current Status:</span>
+                <span className="text-xs text-slate-500 dark:text-slate-400 font-medium block">Current Status:</span>
                 <span
                   className={`inline-block mt-1 px-3 py-1 rounded-full text-xs sm:text-sm font-bold border ${getStatusBadge(
                     application.status
@@ -185,9 +185,9 @@ export const TrackApplicationPage: React.FC = () => {
               </div>
 
               {application.staff_notes && (
-                <div className="text-xs bg-white border border-slate-200 p-3 rounded-xl max-w-md">
-                  <strong className="text-slate-800 block mb-0.5">Admissions Desk Notice:</strong>
-                  <span className="text-slate-600 whitespace-pre-line">{application.staff_notes}</span>
+                <div className="text-xs bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-3 rounded-xl max-w-md">
+                  <strong className="text-slate-800 dark:text-slate-200 block mb-0.5">Admissions Desk Notice:</strong>
+                  <span className="text-slate-600 dark:text-slate-300 whitespace-pre-line">{application.staff_notes}</span>
                 </div>
               )}
             </div>
@@ -195,37 +195,37 @@ export const TrackApplicationPage: React.FC = () => {
             {/* Applicant Bio & Course Details */}
             <div className="p-6 sm:p-8 space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-                <div className="p-3.5 rounded-xl bg-slate-50 space-y-1">
-                  <span className="text-slate-400 block">Applicant Name:</span>
-                  <strong className="text-slate-900 text-sm block">{application.full_name}</strong>
-                  <span className="text-slate-500">S/D/O {application.father_name}</span>
+                <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-1">
+                  <span className="text-slate-400 dark:text-slate-500 block">Applicant Name:</span>
+                  <strong className="text-slate-900 dark:text-white text-sm block">{application.full_name}</strong>
+                  <span className="text-slate-500 dark:text-slate-400">S/D/O {application.father_name}</span>
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-slate-50 space-y-1">
-                  <span className="text-slate-400 block">CNIC / Form-B:</span>
-                  <strong className="text-slate-900 text-sm block">{application.cnic_number}</strong>
-                  <span className="text-slate-500">District: {application.district}</span>
+                <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-1">
+                  <span className="text-slate-400 dark:text-slate-500 block">CNIC / Form-B:</span>
+                  <strong className="text-slate-900 dark:text-white text-sm block">{application.cnic_number}</strong>
+                  <span className="text-slate-500 dark:text-slate-400">District: {application.district}</span>
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-slate-50 space-y-1">
-                  <span className="text-slate-400 block">Preferred Course:</span>
-                  <strong className="text-slate-900 text-sm block text-emerald-800">
+                <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-1">
+                  <span className="text-slate-400 dark:text-slate-500 block">Preferred Course:</span>
+                  <strong className="text-slate-900 dark:text-white text-sm block text-emerald-700 dark:text-emerald-400">
                     {application.first_preference_course_name || 'IT Course'}
                   </strong>
-                  <span className="text-slate-500">Timing: {application.preferred_timing}</span>
+                  <span className="text-slate-500 dark:text-slate-400">Timing: {application.preferred_timing}</span>
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-slate-50 space-y-1">
-                  <span className="text-slate-400 block">Qualification:</span>
-                  <strong className="text-slate-900 text-sm block">{application.highest_qualification}</strong>
-                  <span className="text-slate-500">Marks: {application.obtained_marks} / {application.total_marks}</span>
+                <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-1">
+                  <span className="text-slate-400 dark:text-slate-500 block">Qualification:</span>
+                  <strong className="text-slate-900 dark:text-white text-sm block">{application.highest_qualification}</strong>
+                  <span className="text-slate-500 dark:text-slate-400">Marks: {application.obtained_marks} / {application.total_marks}</span>
                 </div>
               </div>
 
               {/* Status Audit History Timeline */}
-              <div className="space-y-4 pt-4 border-t border-slate-100">
-                <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-emerald-600" />
+              <div className="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                  <Clock className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   Application Processing History
                 </h3>
 
@@ -234,25 +234,25 @@ export const TrackApplicationPage: React.FC = () => {
                     application.history.map((h, i) => (
                       <div
                         key={h.id || i}
-                        className="flex items-start gap-3 p-3 rounded-xl bg-slate-50/80 border border-slate-100 text-xs"
+                        className="flex items-start gap-3 p-3 rounded-xl bg-slate-50/80 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 text-xs"
                       >
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
+                        <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
                         <div className="flex-1 space-y-0.5">
                           <div className="flex items-center justify-between">
-                            <strong className="text-slate-900">{h.new_status}</strong>
-                            <span className="text-[11px] text-slate-400">
+                            <strong className="text-slate-900 dark:text-white">{h.new_status}</strong>
+                            <span className="text-[11px] text-slate-400 dark:text-slate-500">
                               {new Date(h.created_at).toLocaleString()}
                             </span>
                           </div>
                           {h.reason_note && (
-                            <p className="text-slate-600 text-xs">{h.reason_note}</p>
+                            <p className="text-slate-600 dark:text-slate-300 text-xs">{h.reason_note}</p>
                           )}
-                          <span className="text-[10px] text-slate-400 block">By: {h.changed_by || 'Staff'}</span>
+                          <span className="text-[10px] text-slate-400 dark:text-slate-500 block">By: {h.changed_by || 'Staff'}</span>
                         </div>
                       </div>
                     ))
                   ) : (
-                    <p className="text-xs text-slate-500">Application submitted and awaiting review.</p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">Application submitted and awaiting review.</p>
                   )}
                 </div>
               </div>

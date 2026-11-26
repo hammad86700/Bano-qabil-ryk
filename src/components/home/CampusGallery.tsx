@@ -182,18 +182,18 @@ export const CampusGallery: React.FC = () => {
     : GALLERY_ITEMS.filter(item => item.category === activeCategory);
 
   return (
-    <section className="py-20 bg-slate-50 border-t border-slate-200">
+    <section className="py-20 bg-slate-50 dark:bg-slate-900/40 border-t border-slate-200 dark:border-slate-800 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold uppercase tracking-wider mb-4">
-            <Camera className="w-4 h-4 text-emerald-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 text-emerald-800 dark:text-emerald-300 text-xs font-semibold uppercase tracking-wider mb-4">
+            <Camera className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
             Rahim Yar Khan Campus Life
           </div>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Moments That Define Our Movement
           </h2>
-          <p className="mt-4 text-lg text-slate-600">
+          <p className="mt-4 text-lg text-slate-600 dark:text-slate-300">
             Real scenes from our entry tests, computer labs, workshops, and graduation ceremonies across District Rahim Yar Khan.
           </p>
 
@@ -203,9 +203,9 @@ export const CampusGallery: React.FC = () => {
               href="https://www.facebook.com/BanoQabilRYK/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 px-4 py-2 rounded-full transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/50 hover:bg-blue-100 dark:hover:bg-blue-900/50 border border-blue-200 dark:border-blue-800/60 px-4 py-2 rounded-full transition-colors"
             >
-              <ThumbsUp className="w-4 h-4 text-blue-600" />
+              <ThumbsUp className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               Follow daily photo & event updates on Facebook (@BanoQabilRYK)
               <ExternalLink className="w-3.5 h-3.5 ml-1" />
             </a>
@@ -218,10 +218,10 @@ export const CampusGallery: React.FC = () => {
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
-              className={`px-4 py-2 rounded-full text-sm font-semibold transition-all ${
+              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all ${
                 activeCategory === cat.id
                   ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/20'
-                  : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 hover:text-slate-900'
+                  : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
               {cat.label}
@@ -235,9 +235,9 @@ export const CampusGallery: React.FC = () => {
             <div
               key={item.id}
               onClick={() => setSelectedPhoto(item)}
-              className="group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 cursor-pointer flex flex-col"
+              className="group relative bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 border border-slate-200 dark:border-slate-700/80 cursor-pointer flex flex-col"
             >
-              <div className="relative aspect-4/3 overflow-hidden bg-slate-100">
+              <div className="relative aspect-4/3 overflow-hidden bg-slate-100 dark:bg-slate-900">
                 <img
                   src={item.image}
                   alt={item.title}
@@ -247,7 +247,7 @@ export const CampusGallery: React.FC = () => {
                 <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity" />
                 
                 {/* Category badge */}
-                <span className="absolute top-3 left-3 bg-white/95 backdrop-blur-xs text-slate-900 text-xs font-bold px-2.5 py-1 rounded-md shadow-xs">
+                <span className="absolute top-3 left-3 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xs text-slate-900 dark:text-white text-xs font-bold px-2.5 py-1 rounded-md shadow-xs">
                   {item.categoryLabel}
                 </span>
 
@@ -261,20 +261,20 @@ export const CampusGallery: React.FC = () => {
 
               <div className="p-4 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="font-bold text-slate-900 text-base group-hover:text-emerald-700 transition-colors line-clamp-2">
+                  <h3 className="font-bold text-slate-900 dark:text-white text-base group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-xs text-slate-500 flex items-center gap-1">
-                    <MapPin className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1">
+                    <MapPin className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span className="truncate">{item.campus}</span>
                   </p>
                 </div>
-                <div className="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-700/70 flex items-center justify-between text-xs text-slate-400 dark:text-slate-400">
                   <span className="flex items-center gap-1">
                     <Calendar className="w-3.5 h-3.5" />
                     {item.date}
                   </span>
-                  <span className="text-emerald-600 font-semibold group-hover:underline">
+                  <span className="text-emerald-600 dark:text-emerald-400 font-semibold group-hover:underline">
                     Expand &rarr;
                   </span>
                 </div>
@@ -286,11 +286,11 @@ export const CampusGallery: React.FC = () => {
         {/* Modal Lightbox */}
         {selectedPhoto && (
           <div
-            className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+            className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-200"
             onClick={() => setSelectedPhoto(null)}
           >
             <div
-              className="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl animate-in fade-in zoom-in-95 duration-200"
+              className="bg-white dark:bg-slate-900 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl animate-in zoom-in-95 duration-200 border border-slate-200 dark:border-slate-800"
               onClick={e => e.stopPropagation()}
             >
               <div className="relative aspect-16/9 bg-slate-900">
@@ -314,8 +314,8 @@ export const CampusGallery: React.FC = () => {
               </div>
 
               <div className="p-6 md:p-8">
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 mb-2">
-                  <span className="flex items-center gap-1 font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                  <span className="flex items-center gap-1 font-medium text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-md border border-emerald-200 dark:border-emerald-800/50">
                     <MapPin className="w-3.5 h-3.5" /> {selectedPhoto.campus}
                   </span>
                   <span className="flex items-center gap-1">
@@ -323,15 +323,15 @@ export const CampusGallery: React.FC = () => {
                   </span>
                 </div>
 
-                <h3 className="text-xl md:text-2xl font-bold text-slate-900 mt-2">
+                <h3 className="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mt-2">
                   {selectedPhoto.title}
                 </h3>
 
-                <p className="mt-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed">
                   {selectedPhoto.description}
                 </p>
 
-                <div className="mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                <div className="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-4">
                   <a
                     href={selectedPhoto.facebookUrl || 'https://www.facebook.com/BanoQabilRYK/'}
                     target="_blank"
@@ -345,7 +345,7 @@ export const CampusGallery: React.FC = () => {
 
                   <button
                     onClick={() => setSelectedPhoto(null)}
-                    className="text-sm font-medium text-slate-600 hover:text-slate-900 px-4 py-2"
+                    className="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white px-4 py-2"
                   >
                     Close
                   </button>
