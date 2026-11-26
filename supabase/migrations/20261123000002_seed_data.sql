@@ -41,7 +41,7 @@ VALUES
     '4 Months',
     '6 Hours / Week',
     6,
-    'Beginner to Intermediate',
+    'Beginner',
     'Matriculation or Intermediate (FA/FSc/ICS/I.Com)',
     'Basic operating system and browser navigation skills',
     'Personal laptop with at least 8GB RAM, or access to campus lab',

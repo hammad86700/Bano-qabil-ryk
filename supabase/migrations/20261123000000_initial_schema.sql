@@ -107,7 +107,7 @@ CREATE TABLE IF NOT EXISTS public.courses (
     duration TEXT NOT NULL, -- e.g. '3 Months', '6 Months'
     weekly_hours TEXT DEFAULT '6 Hours / Week',
     total_modules INT DEFAULT 4,
-    level TEXT CHECK (level IN ('Beginner', 'Intermediate', 'Advanced', 'All Levels')) DEFAULT 'Beginner',
+    level TEXT CHECK (level IN ('Beginner', 'Intermediate', 'Advanced', 'All Levels', 'Beginner to Intermediate')) DEFAULT 'Beginner',
     required_qualification TEXT DEFAULT 'Matriculation / Intermediate or equivalent',
     prerequisites TEXT DEFAULT 'Basic computer literacy and enthusiasm to learn',
     required_equipment TEXT DEFAULT 'Laptop or access to a computer lab',

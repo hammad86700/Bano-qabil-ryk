@@ -1,10 +1,6 @@
 ﻿-- ==============================================================================
 -- BANO QABIL RAHIM YAR KHAN - COMPLETE ONE-CLICK SUPABASE SETUP SCRIPT
 -- Copy this ENTIRE file into Supabase Dashboard -> SQL Editor and click 'RUN'.
--- It will create:
---   1. All 41 tables, indexes, functions, and triggers
---   2. Complete Row-Level Security (RLS) policies
---   3. All seed data (Courses, Campuses, Announcements, FAQs, Chatbot Knowledge)
 -- ==============================================================================
 
 -- ==============================================================================
@@ -116,7 +112,7 @@ CREATE TABLE IF NOT EXISTS public.courses (
     duration TEXT NOT NULL, -- e.g. '3 Months', '6 Months'
     weekly_hours TEXT DEFAULT '6 Hours / Week',
     total_modules INT DEFAULT 4,
-    level TEXT CHECK (level IN ('Beginner', 'Intermediate', 'Advanced', 'All Levels')) DEFAULT 'Beginner',
+    level TEXT CHECK (level IN ('Beginner', 'Intermediate', 'Advanced', 'All Levels', 'Beginner to Intermediate')) DEFAULT 'Beginner',
     required_qualification TEXT DEFAULT 'Matriculation / Intermediate or equivalent',
     prerequisites TEXT DEFAULT 'Basic computer literacy and enthusiasm to learn',
     required_equipment TEXT DEFAULT 'Laptop or access to a computer lab',
@@ -954,6 +950,17 @@ USING (public.current_user_has_role('super_admin') OR public.current_user_has_ro
 -- SECTION 3: SEED DATA & INITIAL KNOWLEDGE
 -- ==============================================================================
 
+-- Update check constraint on courses in case table was already created
+DO $$ 
+BEGIN
+    IF EXISTS (
+        SELECT 1 FROM pg_constraint WHERE conname = 'courses_level_check'
+    ) THEN
+        ALTER TABLE public.courses DROP CONSTRAINT courses_level_check;
+        ALTER TABLE public.courses ADD CONSTRAINT courses_level_check CHECK (level IN ('Beginner', 'Intermediate', 'Advanced', 'All Levels', 'Beginner to Intermediate'));
+    END IF;
+END $$;
+
 -- ==============================================================================
 -- BANO QABIL RAHIM YAR KHAN - SEED DATA
 -- Authentic initial data tailored for Rahim Yar Khan, Punjab, Pakistan
@@ -997,7 +1004,7 @@ VALUES
     '4 Months',
     '6 Hours / Week',
     6,
-    'Beginner to Intermediate',
+    'Beginner',
     'Matriculation or Intermediate (FA/FSc/ICS/I.Com)',
     'Basic operating system and browser navigation skills',
     'Personal laptop with at least 8GB RAM, or access to campus lab',
