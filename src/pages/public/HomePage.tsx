@@ -28,6 +28,7 @@ import { CampusGallery } from '../../components/home/CampusGallery';
 import { HeroBackgroundSlider } from '../../components/home/HeroBackgroundSlider';
 import { HeroPhotoShowcase } from '../../components/home/HeroPhotoShowcase';
 import { CampusLifeReel } from '../../components/home/CampusLifeReel';
+import { OfficialCampaignBanner } from '../../components/home/OfficialCampaignBanner';
 
 export const HomePage: React.FC = () => {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -206,6 +207,9 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <CampusActivitiesSlider />
       </section>
+
+      {/* 2.7 OFFICIAL YOUTH CAMPAIGN BANNER */}
+      <OfficialCampaignBanner />
 
       {/* 3. WHY CHOOSE BANO QABIL RAHIM YAR KHAN */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -29,6 +29,17 @@ export interface ShowcasePhoto {
 
 export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
+    id: 'campaign-youth-banner',
+    src: '/images/banners/bano-qabil-youth-banner.jpg',
+    type: 'ceremony',
+    badge: '🌟 Free IT Education for Youth',
+    title: 'Free IT Education & Digital Employment Drive',
+    subtitle: 'Extending support to empower the youth of District Rahim Yar Khan through modern digital skills and free scholarships.',
+    location: 'District Rahim Yar Khan',
+    date: 'Official Campaign',
+    highlights: ['100% Free Education', 'Digital Employment', 'Youth Empowerment'],
+  },
+  {
     id: 'ceremony-1',
     src: '/images/graduation-ceremony/grad-1.jpg',
     type: 'ceremony',
