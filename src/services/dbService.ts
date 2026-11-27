@@ -48,6 +48,7 @@ import {
   INITIAL_FEE_POLICIES,
   INITIAL_NOTIFICATIONS,
 } from './initialData';
+import { queryAssistantEngine } from './assistantService';
 
 // Local storage key for persistence across browser refreshes
 const STORAGE_KEY = 'bq_ryk_db_state_v1';
@@ -828,72 +829,11 @@ export const dbService = {
     return db.knowledge.find((k) => k.id === item.id) || db.knowledge[db.knowledge.length - 1];
   },
 
-  queryChatbot: async (userMessage: string): Promise<{ answer: string; matchedTopic?: string }> => {
-    const query = userMessage.toLowerCase().trim();
-
-    // 1. Direct Course Query Matching
-    const matchedCourse = db.courses.find(
-      (c) =>
-        query.includes(c.name.toLowerCase()) ||
-        query.includes(c.slug.replace(/-/g, ' ')) ||
-        (query.includes('react') && c.slug.includes('web')) ||
-        (query.includes('python') && c.slug.includes('python')) ||
-        (query.includes('flutter') && c.slug.includes('flutter')) ||
-        (query.includes('design') && c.slug.includes('design'))
-    );
-
-    if (matchedCourse) {
-      return {
-        answer: `**${matchedCourse.name}**\n\n${matchedCourse.short_description}\n\n- **Duration:** ${matchedCourse.duration} (${matchedCourse.weekly_hours})\n- **Level:** ${matchedCourse.level}\n- **Eligibility:** ${matchedCourse.required_qualification}\n- **Fee:** 100% Free Merit Scholarship\n\nYou can apply for this course on our Admissions page!`,
-        matchedTopic: matchedCourse.name,
-      };
-    }
-
-    // 2. Chatbot Knowledge Keyword Matching
-    let bestMatch: ChatbotKnowledge | null = null;
-    let highestScore = 0;
-
-    for (const item of db.knowledge) {
-      if (!item.is_active) continue;
-      let score = 0;
-      for (const kw of item.keywords) {
-        if (query.includes(kw.toLowerCase())) {
-          score += 2;
-        } else {
-          const words = kw.toLowerCase().split(' ');
-          for (const w of words) {
-            if (w.length > 3 && query.includes(w)) {
-              score += 1;
-            }
-          }
-        }
-      }
-      if (score > highestScore) {
-        highestScore = score;
-        bestMatch = item;
-      }
-    }
-
-    if (bestMatch && highestScore >= 2) {
-      return { answer: bestMatch.answer, matchedTopic: bestMatch.topic };
-    }
-
-    // 3. FAQ Keyword Search Fallback
-    const matchedFaq = db.faqs.find((f) => {
-      const q = f.question.toLowerCase();
-      return query.split(' ').some((word) => word.length > 4 && q.includes(word));
-    });
-
-    if (matchedFaq) {
-      return { answer: matchedFaq.answer, matchedTopic: matchedFaq.question };
-    }
-
-    // 4. Courteous Fallback
-    return {
-      answer:
-        "Thank you for contacting Bano Qabil Rahim Yar Khan. I can help you with course offerings, online admission steps, entry test schedules, campus locations in RYK, and eligibility criteria.\n\nFor personalized inquiries, you can also contact our admissions office at **+92 68 5871234** or WhatsApp **+92 300 1234567** (Railway Road Campus).",
-      matchedTopic: 'Help Desk',
-    };
+  queryChatbot: async (
+    userMessage: string,
+    preferredLang?: 'roman_urdu' | 'english' | 'auto'
+  ): Promise<{ answer: string; matchedTopic?: string; language?: 'roman_urdu' | 'english' }> => {
+    return queryAssistantEngine(userMessage, preferredLang);
   },
 
   // Website CMS
