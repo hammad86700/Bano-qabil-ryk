@@ -14,9 +14,9 @@ export const CEREMONY_PHOTOS: CeremonyPhoto[] = [
     caption: 'Graduating students receiving accredited IT diplomas in Rahim Yar Khan',
   },
   {
-    src: '/images/graduation-ceremony/grad-2.jpg',
-    title: 'Leadership & Academic Patrons',
-    caption: 'Dignitaries and Alkhidmat leadership inspiring the youth of Southern Punjab',
+    src: '/images/it-lab/lab-1.jpg',
+    title: 'Advanced IT Computer Lab',
+    caption: 'Hands-on practical coding workstations with optical fiber internet',
   },
   {
     src: '/images/graduation-ceremony/grad-3.jpg',
@@ -24,19 +24,34 @@ export const CEREMONY_PHOTOS: CeremonyPhoto[] = [
     caption: 'Recognizing high achievers in Full Stack Development, AI, and Design',
   },
   {
+    src: '/images/it-lab/lab-2.jpg',
+    title: 'Modern Coding Workstations',
+    caption: 'State-of-the-art software house simulation environment for students',
+  },
+  {
     src: '/images/graduation-ceremony/grad-4.jpg',
     title: 'Ceremony Stage & Conferment',
     caption: 'Proud graduates accepting industry-recognized QR-verified credentials',
   },
   {
-    src: '/images/graduation-ceremony/grad-5.jpg',
-    title: 'Pride of Rahim Yar Khan',
-    caption: 'Family members and community elders celebrating student triumphs',
+    src: '/images/it-lab/lab-3.jpg',
+    title: '1-on-1 Instructor Mentorship',
+    caption: 'Experienced software engineers guiding students through debugging and portfolios',
   },
   {
     src: '/images/graduation-ceremony/grad-6.jpg',
     title: 'Graduation Class of Digital Leaders',
     caption: 'Trained and ready for remote international freelancing and tech careers',
+  },
+  {
+    src: '/images/graduation-ceremony/grad-2.jpg',
+    title: 'Leadership & Academic Patrons',
+    caption: 'Dignitaries and Alkhidmat leadership inspiring the youth of Southern Punjab',
+  },
+  {
+    src: '/images/graduation-ceremony/grad-5.jpg',
+    title: 'Pride of Rahim Yar Khan',
+    caption: 'Family members and community elders celebrating student triumphs',
   },
   {
     src: '/images/graduation-ceremony/grad-7.jpg',
@@ -106,11 +121,11 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({ onPh
       })}
 
       {/* Multi-layered cinematic gradient scrim */}
-      {/* 1. Left-to-right darken to ensure text readability */}
-      <div className="absolute inset-0 z-2 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-900/70" />
+      {/* 1. Left-to-right darken to ensure text readability on the left while keeping right clear */}
+      <div className="absolute inset-0 z-2 bg-gradient-to-r from-slate-950/95 via-slate-950/60 to-slate-950/30" />
 
       {/* 2. Top and bottom fade for seamless transition */}
-      <div className="absolute inset-0 z-2 bg-gradient-to-b from-slate-950/90 via-transparent to-slate-950" />
+      <div className="absolute inset-0 z-2 bg-gradient-to-b from-slate-950/70 via-transparent to-slate-950/90" />
 
       {/* 3. Radial ambient emerald glow */}
       <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-emerald-500/15 rounded-full blur-3xl z-2 pointer-events-none" />

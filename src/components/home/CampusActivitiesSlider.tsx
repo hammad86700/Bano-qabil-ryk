@@ -105,6 +105,32 @@ export const CampusActivitiesSlider: React.FC = () => {
       ctaText: 'Start Your Application',
       ctaLink: '/apply',
     },
+    {
+      id: 'slide-7',
+      badge: 'Graduation Class',
+      title: 'Graduating Class of Tech Leaders in Official Robes',
+      subtitle:
+        'Hundreds of ambitious youth proudly donning graduation robes, ready to capture remote global jobs and start software development agencies.',
+      location: 'Convention Grounds, Rahim Yar Khan',
+      date: 'Convocation Day',
+      tag: 'Digital Leaders',
+      imageUrl: '/images/graduation-ceremony/grad-6.jpg',
+      ctaText: 'Explore IT Programs',
+      ctaLink: '/courses',
+    },
+    {
+      id: 'slide-8',
+      badge: 'Alkhidmat Movement',
+      title: 'Empowering Southern Punjab with 100% Free IT Education',
+      subtitle:
+        'Grand gathering of academic patrons, community elders, and graduates celebrating zero student debt and merit-based technology enablement.',
+      location: 'Grand Auditorium, Rahim Yar Khan',
+      date: 'Alkhidmat Convocation Drive',
+      tag: '100% Free Education',
+      imageUrl: '/images/graduation-ceremony/grad-7.jpg',
+      ctaText: 'Apply for Scholarship',
+      ctaLink: '/apply',
+    },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);

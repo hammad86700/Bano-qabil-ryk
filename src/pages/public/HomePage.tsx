@@ -26,6 +26,8 @@ import { BanoQabilLogo } from '../../components/common/BanoQabilLogo';
 import { CampusActivitiesSlider } from '../../components/home/CampusActivitiesSlider';
 import { CampusGallery } from '../../components/home/CampusGallery';
 import { HeroBackgroundSlider } from '../../components/home/HeroBackgroundSlider';
+import { HeroPhotoShowcase } from '../../components/home/HeroPhotoShowcase';
+import { CampusLifeReel } from '../../components/home/CampusLifeReel';
 
 export const HomePage: React.FC = () => {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -105,7 +107,7 @@ export const HomePage: React.FC = () => {
               </p>
 
               {/* Action Buttons */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
                 <Link
                   to="/apply"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-base font-semibold rounded-xl shadow-lg shadow-emerald-600/30 transition-all transform hover:-translate-y-0.5"
@@ -116,90 +118,43 @@ export const HomePage: React.FC = () => {
 
                 <Link
                   to="/courses"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-base font-semibold rounded-xl border border-slate-700 transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-slate-800/90 hover:bg-slate-700 text-slate-200 text-base font-semibold rounded-xl border border-slate-700 transition-colors"
                 >
                   Explore IT Courses
                 </Link>
 
                 <Link
                   to="/track"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-slate-400 hover:text-white text-sm font-medium transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 text-slate-400 hover:text-white text-sm font-medium transition-colors"
                 >
-                  Track Application Status →
+                  Track Status →
                 </Link>
               </div>
 
               {/* Trust Badges */}
-              <div className="pt-6 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-slate-800 text-xs text-slate-400">
+              <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-slate-800/80 text-xs text-slate-300">
                 <div className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>100% Free Scholarships</span>
+                  <span>100% Free Scholarship</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Physical Lab Classes</span>
+                  <span>Modern IT Labs</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Dedicated Female Slots</span>
+                  <span>QR Verifiable Diplomas</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <span>Female Batch Slots</span>
                 </div>
               </div>
             </div>
 
-            {/* Hero Right Card / Visual */}
-            <div className="lg:col-span-5">
-              <div className="relative mx-auto max-w-md bg-gradient-to-tr from-slate-900 via-slate-800 to-slate-900 border border-slate-700/80 rounded-2xl p-6 shadow-2xl">
-                {/* Header Tag */}
-                <div className="flex items-center justify-between pb-4 border-b border-slate-700">
-                  <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
-                      <GraduationCap className="w-5 h-5" />
-                    </div>
-                    <div>
-                      <h4 className="text-sm font-bold text-white">Admissions Desk RYK</h4>
-                      <p className="text-[11px] text-emerald-400">Youth Intake Cycle 2026</p>
-                    </div>
-                  </div>
-                  <span className="px-2.5 py-1 text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 rounded-full">
-                    Open Now
-                  </span>
-                </div>
-
-                {/* Admission Highlights List */}
-                <div className="py-4 space-y-3.5 text-xs text-slate-300">
-                  <div className="flex items-start gap-3 p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/60">
-                    <Calendar className="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" />
-                    <div>
-                      <strong className="text-white block">Application Deadline:</strong>
-                      <span>December 31, 2026 • Rolling Selection</span>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3 p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/60">
-                    <Award className="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" />
-                    <div>
-                      <strong className="text-white block">Selection Criteria:</strong>
-                      <span>Aptitude Test + Short Interview (100% Merit)</span>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3 p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/60">
-                    <MapPin className="w-4 h-4 text-emerald-400 mt-0.5 shrink-0" />
-                    <div>
-                      <strong className="text-white block">Test Locations:</strong>
-                      <span>Main Campus (Railway Rd) & City Tech (Khanpur Rd)</span>
-                    </div>
-                  </div>
-                </div>
-
-                <Link
-                  to="/apply"
-                  className="w-full mt-2 inline-flex items-center justify-center gap-2 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold rounded-xl transition-all shadow-md"
-                >
-                  Fill Online Admission Form
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
+            {/* Hero Right Column: Crystal-Clear Interactive Photo Showcase */}
+            <div className="lg:col-span-5 w-full">
+              <HeroPhotoShowcase />
             </div>
           </div>
         </div>
@@ -243,6 +198,9 @@ export const HomePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* 2.2 CONTINUOUS CAMPUS LIFE & IT LAB REEL */}
+      <CampusLifeReel />
 
       {/* 2.5 CAMPUS ACTIVITIES SLIDER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
