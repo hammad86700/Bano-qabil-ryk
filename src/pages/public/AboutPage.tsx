@@ -36,9 +36,17 @@ export const AboutPage: React.FC = () => {
 
   return (
     <div className="space-y-16 pb-20">
-      {/* Header Banner */}
-      <section className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white py-16 px-4">
-        <div className="max-w-7xl mx-auto text-center space-y-4">
+      {/* Header Banner with Master Campus Background */}
+      <section className="relative overflow-hidden bg-slate-950 text-white py-16 sm:py-24 px-4">
+        <div className="absolute inset-0 z-0 pointer-events-none select-none">
+          <img
+            src="/images/banners/bano-qabil-ryk-master-banner.jpg"
+            alt="Bano Qabil Rahim Yar Khan Campus"
+            className="w-full h-full object-cover object-center opacity-30"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/85 via-slate-950/75 to-slate-950" />
+        </div>
+        <div className="max-w-7xl mx-auto text-center space-y-4 relative z-10">
           <div className="flex justify-center mb-2">
             <BanoQabilLogo size="lg" light={true} showSubtitle={true} />
           </div>

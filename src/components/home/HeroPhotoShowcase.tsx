@@ -29,6 +29,17 @@ export interface ShowcasePhoto {
 
 export const SHOWCASE_PHOTOS: ShowcasePhoto[] = [
   {
+    id: 'master-campus-banner',
+    src: '/images/banners/bano-qabil-ryk-master-banner.jpg',
+    type: 'ceremony',
+    badge: '🏛️ Official Campus Composite',
+    title: 'Bano Qabil Rahim Yar Khan — Campus & Lab Composite',
+    subtitle: 'Female & male IT computer coding labs, grand convocation gathering, and modern campus facilities.',
+    location: 'District Rahim Yar Khan',
+    date: 'Official Master Brand',
+    highlights: ['Female Coding Lab', 'Male IT Labs', 'Grand Convocation', 'Campus Entrance'],
+  },
+  {
     id: 'campaign-youth-banner',
     src: '/images/banners/bano-qabil-youth-banner.jpg',
     type: 'ceremony',

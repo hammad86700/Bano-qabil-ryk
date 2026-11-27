@@ -77,8 +77,8 @@ export const HomePage: React.FC = () => {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 my-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Hero Left Content */}
-            <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+            {/* Hero Left Content with elegant glassmorphic backing for 100% contrast and responsiveness on all devices */}
+            <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left bg-slate-950/80 lg:bg-slate-950/55 backdrop-blur-md p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/10 shadow-2xl transition-all">
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
                 <BanoQabilLogo size="sm" light={true} showSubtitle={false} />
                 <span className="hidden sm:inline-block text-slate-600">|</span>

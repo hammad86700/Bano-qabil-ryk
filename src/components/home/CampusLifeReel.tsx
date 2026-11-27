@@ -25,6 +25,15 @@ interface ReelPhoto {
 
 const REEL_PHOTOS: ReelPhoto[] = [
   {
+    id: 'master-campus-banner',
+    src: '/images/banners/bano-qabil-ryk-master-banner.jpg',
+    category: 'ceremony',
+    categoryLabel: '🏛️ Official Campus Composite',
+    title: 'Bano Qabil Rahim Yar Khan — Master Campus & Lab Showcase',
+    description: 'Female & male IT coding labs, grand convocation audience, and campus entrance in Rahim Yar Khan.',
+    location: 'District Rahim Yar Khan',
+  },
+  {
     id: 'grad-1',
     src: '/images/graduation-ceremony/grad-1.jpg',
     category: 'ceremony',

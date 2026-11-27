@@ -9,6 +9,11 @@ export interface CeremonyPhoto {
 
 export const CEREMONY_PHOTOS: CeremonyPhoto[] = [
   {
+    src: '/images/banners/bano-qabil-ryk-master-banner.jpg',
+    title: 'Bano Qabil Rahim Yar Khan — Official Campus & Lab Master Collage',
+    caption: 'Female & Male High-Tech IT Labs, Convocation Arena, and Campus Entrance in RYK',
+  },
+  {
     src: '/images/graduation-ceremony/grad-1.jpg',
     title: 'Grand Convocation Ceremony',
     caption: 'Graduating students receiving accredited IT diplomas in Rahim Yar Khan',
